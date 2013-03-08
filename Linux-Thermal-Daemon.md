@@ -1,0 +1,2 @@
+The demand for high performance desktop/laptop systems resulted in higher power dissipation. This problem is compounded by increase in demand for small form factor systems. This is increasingly difficult to deal performance and thermal in isolation. This is important to deal with thermal issues without significantly impacting performance proactively.
+The solution used to address this issue is to develop a thermal daemon, which proactively control thermal using P-states, T-states and using Intel power clamp driver.
